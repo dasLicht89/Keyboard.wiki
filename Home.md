@@ -6,7 +6,7 @@ Tofu60
 
 https://kbdfans.com/collections/tofu60/products/tofu-acrylic-frosted-60-case
 
-KBD-Fans
+Blade60 \\
 https://kbdfans.com/collections/case/products/icblade-aluminum-60-keyboard-case?variant=39353039782027
 
 # PCBs
